@@ -1,2 +1,7 @@
-# clean-markdown-notes
-Personal notes, study guides, and structured markdown templates organized by topic.
+# Clean Markdown Notes
+
+A simple collection of structured notes and templates written in Markdown.
+
+## Structure
+- `notes/` — Topic notes and summaries
+- `templates/` — Reusable note and checklist templates
